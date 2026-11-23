@@ -4,3 +4,4 @@
    overview-tab
    drive-tab
    advanced-tab
+   steam-deck

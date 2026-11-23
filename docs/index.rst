@@ -58,12 +58,6 @@ How this differs from the course site
 
 .. toctree::
    :maxdepth: 1
-   :caption: Design
-
-   Design <design/index>
-
-.. toctree::
-   :maxdepth: 1
    :caption: Help
 
    Troubleshooting <troubleshooting/index>
